@@ -1,0 +1,3 @@
+# Install PyTorch separately as described in README.md.
+numpy==2.2.6
+scipy==1.15.3
