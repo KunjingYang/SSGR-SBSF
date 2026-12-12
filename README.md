@@ -2,17 +2,15 @@
 
 A MATLAB + PyTorch implementation for unregistered hyperspectral and multispectral image fusion.
 
-This minimal release includes both demo datasets and is approximately 24 MB, below the 50 MB upload limit.
-
 Copyright (c) 2026 by  
 Kunjing Yang, Libin Zheng, Minru Bai, Ting Lu and Leyuan Fang
 
 This repository contains the implementation of the paper:
 
 > **Spectral Super-Resolution Guided Registration for Hyperspectral and Multispectral Blind Fusion**, *Kunjing Yang, Libin Zheng, Minru Bai, Ting Lu and Leyuan Fang*  
-> Accepted by **IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)**.
+**IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)**.
 
-arXiv: [https://arxiv.org/abs/2506.20293](https://arxiv.org/abs/2506.20293)
+Paper: [https://ieeexplore.ieee.org/abstract/document/11783156](https://ieeexplore.ieee.org/abstract/document/11783156)
 
 **Code notices:** See [THIRD_PARTY.md](THIRD_PARTY.md) for the original notices in the bundled helper functions.
 
@@ -24,17 +22,6 @@ SSGR-SBSF addresses the registration and blind fusion of low-resolution hyperspe
 2. **SBSF:** Performs subspace-based blind fusion using the reconstructed spectral information and the high-resolution MSI.
 3. **Demo Experiments:** Provides three-step MATLAB/PyTorch workflows for Pavia University and the Superballs scene from CAVE.
 
-**The framework of SSGR-SBSF**
-
-```mermaid
-flowchart LR
-    A[Unregistered LR-HSI] --> C[SSGR: spectral prior learning]
-    B[HR-MSI] --> C
-    C --> D[Aligned reconstructed HSI]
-    D --> E[SBSF: blind fusion]
-    B --> E
-    E --> F[Final HR-HSI]
-```
 
 ## 🛠️ Installation
 
@@ -247,10 +234,7 @@ If you use this code for your research, please cite the paper. Until final TPAMI
 @misc{yang2025ssgrsbsf,
   title={Spectral Super-Resolution Guided Registration for Hyperspectral and Multispectral Blind Fusion},
   author={Yang, Kunjing and Zheng, Libin and Bai, Minru and Lu, Ting and Fang, Leyuan},
-  year={2025},
-  eprint={2506.20293},
-  archivePrefix={arXiv},
-  primaryClass={cs.CV},
-  url={https://arxiv.org/abs/2506.20293}
+  year={2029},
+  doi={10.1109/TPAMI.2026.3750924}
 }
 ```
